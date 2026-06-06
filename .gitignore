@@ -139,3 +139,8 @@ kernel/configs/android-*.cfg
 #Ignoring Android.bp link file
 #
 Android.bp
+Build_local.sh
+arch/arm64/configs/xmik_defconfig
+arch/arm64/configs/chimera_defconfig
+build.log
+out/
